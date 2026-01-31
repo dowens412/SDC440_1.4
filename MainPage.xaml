@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_1._4_David_Owens.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <!-- Main Heading -->
+            <Label
+                Text="David Owens - UI Controls"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <!-- Text Entry -->
+            <Entry
+                Placeholder="Enter some text"
+                x:Name="txtInput" />
+
+            <!-- Buttons Grid -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Button
+                    Text="Display Text"
+                    Grid.Column="0"
+                    Clicked="OnDisplayClicked" />
+
+                <Button
+                    Text="Reset"
+                    Grid.Column="1"
+                    Clicked="OnResetClicked" />
+            </Grid>
+
+            <!-- Output Label -->
+            <Label
+                x:Name="lblOutput"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level2"
+                HorizontalOptions="Center" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
